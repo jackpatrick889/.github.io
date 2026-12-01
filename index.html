@@ -6,9 +6,10 @@
 <!-- ✏️ Her name (shows in the browser tab and on Google) -->
 <title>Brooklyn Wood · Violinist & Composer</title>
 <meta name="description" content="Brooklyn Wood is a violinist and composer from Langley, British Columbia, based in Montreal.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
+    /* Optima on Mac/iPhone; Candara (a close cousin) on Windows */
+    --font: Optima, "Optima Nova", Candara, "Segoe UI", "Noto Sans", sans-serif;
     --bg: #121315;
     --panel: #1b1c1f;
     --ink: #e9e4dd;
@@ -20,7 +21,7 @@
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    font-family: "Inter", sans-serif;
+    font-family: var(--font);
     background: var(--bg);
     color: var(--ink);
     line-height: 1.75;
@@ -28,7 +29,7 @@
   }
   a { color: var(--accent); }
   img { display: block; max-width: 100%; }
-  h1, h2, h3 { font-family: "Cormorant Garamond", serif; font-weight: 600; margin: 0; color: #fff; }
+  h1, h2, h3 { font-family: var(--font); font-weight: 400; margin: 0; color: #fff; }
 
   /* ---------- Menu ---------- */
   nav {
@@ -39,7 +40,7 @@
     backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(255,255,255,0.05);
   }
-  nav .name { font-family: "Cormorant Garamond", serif; font-size: 1.45rem; color: #fff; text-decoration: none; }
+  nav .name { font-family: var(--font); font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.22em; color: #fff; text-decoration: none; }
   nav ul { list-style: none; display: flex; gap: 28px; margin: 0; padding: 0; }
   nav ul a { color: var(--soft); text-decoration: none; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; }
   nav ul a:hover { color: #fff; }
@@ -51,11 +52,11 @@
     gap: 5vw; padding: 110px 6vw 60px;
     max-width: 1300px; margin: 0 auto;
   }
-  .hero h1 { font-size: clamp(3.4rem, 8vw, 6.6rem); line-height: 0.98; }
+  .hero h1 { font-size: clamp(2.8rem, 6.5vw, 5.4rem); line-height: 1.02; text-transform: uppercase; letter-spacing: 0.08em; }
   .hero .role { margin-top: 22px; letter-spacing: 0.32em; text-transform: uppercase; font-size: 0.85rem; color: var(--accent); }
   .hero .tagline { color: var(--soft); max-width: 440px; margin-top: 22px; font-size: 1.05rem; }
-  .press { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.3rem; color: #fff; margin-top: 18px; }
-  .press span { font-family: "Inter", sans-serif; font-style: normal; font-size: 0.8rem; color: var(--soft); letter-spacing: 0.05em; }
+  .press { font-family: var(--font); font-style: italic; font-size: 1.3rem; color: #fff; margin-top: 18px; }
+  .press span { font-family: var(--font); font-style: normal; font-size: 0.8rem; color: var(--soft); letter-spacing: 0.05em; }
   .buttons { margin-top: 38px; display: flex; gap: 14px; flex-wrap: wrap; }
   .btn {
     display: inline-block; padding: 14px 30px; text-decoration: none;
@@ -94,7 +95,7 @@
   /* ---------- Compositions list ---------- */
   .works { list-style: none; padding: 0; margin: 28px 0 0; }
   .works li { padding: 14px 0; border-bottom: 1px solid var(--line); }
-  .works .t { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; color: #fff; }
+  .works .t { font-family: var(--font); font-size: 1.35rem; color: #fff; }
   .works .d { color: var(--soft); font-size: 0.9rem; }
 
   /* ---------- Performances ---------- */
@@ -102,7 +103,7 @@
     display: grid; grid-template-columns: 160px 1fr auto; gap: 24px; align-items: baseline;
     padding: 24px 0; border-bottom: 1px solid var(--line);
   }
-  .event .date { font-family: "Cormorant Garamond", serif; font-size: 1.45rem; color: #fff; }
+  .event .date { font-family: var(--font); font-size: 1.45rem; color: #fff; }
   .event .what { font-weight: 500; color: #fff; }
   .event .where { color: var(--soft); font-size: 0.95rem; }
   .event a { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; }
@@ -116,7 +117,7 @@
   /* ---------- Contact ---------- */
   .contact { text-align: center; }
   .contact p { max-width: 560px; margin: 0 auto 24px; color: #d6d0c8; }
-  .contact .email { font-family: "Cormorant Garamond", serif; font-size: 2rem; text-decoration: none; }
+  .contact .email { font-family: var(--font); font-size: 2rem; text-decoration: none; }
   .socials { margin-top: 34px; display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
   .socials a { color: var(--soft); text-decoration: none; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.78rem; }
   .socials a:hover { color: var(--accent); }
@@ -306,7 +307,7 @@
   </div>
 </section>
 
-<footer>© 2026 Brooklyn Wood</footer>
+<footer>© 2026 BROOKLYN WOOD</footer>
 
 <!-- You don't need to touch anything below this line.
      It turns pasted YouTube links into video players. -->
