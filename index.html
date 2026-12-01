@@ -93,7 +93,6 @@
 
   /* ———— Video tiles ———— */
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 46px 26px; }
-  .grid.four { grid-template-columns: repeat(4, 1fr); gap: 40px 22px; }
   .tile .frame { position: relative; aspect-ratio: 16 / 9; background: #0b0b0c; overflow: hidden; cursor: pointer; }
   .tile .frame img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.9); transition: transform 0.6s ease, filter 0.4s; }
   .tile .frame:hover img { transform: scale(1.025); filter: saturate(1); }
@@ -105,13 +104,13 @@
   }
   .tile .frame .play::before { content: ""; margin-left: 3px; border-style: solid; border-width: 7px 0 7px 11px; border-color: transparent transparent transparent #fff; }
   .tile .frame:hover .play { background: var(--accent); border-color: var(--accent); }
-  .tile .frame .src { position: absolute; right: 14px; bottom: 16px; font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.8); pointer-events: none; }
-  .tile .frame.ig { background: linear-gradient(160deg, #26201f, #0f0f11); }
   .tile h4 { margin-top: 15px; font-size: 1.06rem; line-height: 1.35; letter-spacing: 0.01em; }
   .tile p { margin: 4px 0 0; color: var(--soft); font-size: 0.88rem; line-height: 1.5; }
 
   /* Featured piece */
   .feature { display: grid; grid-template-columns: 2fr 1fr; gap: 0 clamp(28px, 4vw, 56px); align-items: end; margin-bottom: 64px; }
+  .feature.flip { grid-template-columns: 1fr 2fr; margin: 72px 0 0; }
+  .feature.flip .frame { order: 2; }
   .feature h4 { margin-top: 0; font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.15; }
   .feature p { font-size: 0.98rem; margin-top: 10px; }
   .feature .score { display: inline-block; margin-top: 26px; font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink); text-decoration: none; padding-bottom: 6px; border-bottom: 1px solid var(--accent); }
@@ -127,18 +126,12 @@
   .press li a:hover { padding-left: 12px; }
   .press li a:hover .head { color: var(--accent); }
 
-  /* ———— Instagram ———— */
-  .insta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; align-items: start; }
-  .insta blockquote.instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; max-width: none !important; }
-  .insta blockquote.instagram-media:not(.instagram-media-rendered) {
-    aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center;
-    background: linear-gradient(160deg, #26201f, #0f0f11); border: 0 !important;
-  }
-  .insta blockquote.instagram-media:not(.instagram-media-rendered) a { color: var(--ink); text-decoration: none; font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; }
-  .follow { aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: flex-end; padding: 32px; text-decoration: none; border: 1px solid var(--rule); transition: border-color 0.3s; }
-  .follow:hover { border-color: var(--accent); }
-  .follow .h { font-size: 1.35rem; color: var(--ink); font-weight: 700; word-break: break-word; }
-  .follow .s { margin-top: 10px; font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+  /* ———— Instagram line ———— */
+  .follow { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-top: 80px; padding: 30px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); text-decoration: none; }
+  .follow .h { font-size: clamp(1.2rem, 2.6vw, 1.7rem); font-weight: 700; color: var(--ink); transition: color 0.2s; }
+  .follow .s { font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--soft); }
+  .follow .s:last-child { color: var(--accent); }
+  .follow:hover .h { color: var(--accent); }
 
   /* ———— Photos ———— */
   .photos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
@@ -157,17 +150,9 @@
 
   footer { padding: 34px var(--inset); display: flex; justify-content: space-between; gap: 20px; font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--soft); border-top: 1px solid var(--rule); }
 
-  /* ———— Pop-up for Instagram reels ———— */
-  .modal { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; padding: 20px; background: rgba(8, 8, 9, 0.9); }
-  .modal.open { display: flex; }
-  .modal .box { width: 100%; max-width: 400px; max-height: 90vh; overflow-y: auto; border-radius: 4px; background: #fff; }
-  .modal .close { position: absolute; top: 14px; right: 22px; border: 0; background: none; color: #fff; font: 300 2.4rem/1 var(--font); cursor: pointer; }
-
   /* ———— Tablet ———— */
   @media (max-width: 1020px) {
-    .grid, .grid.four { grid-template-columns: repeat(2, 1fr); }
-    .insta { grid-template-columns: 1fr 1fr; }
-    .follow { grid-column: 1 / -1; aspect-ratio: auto; min-height: 160px; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
     .press li a { grid-template-columns: 170px 1fr 70px; }
   }
   /* ———— Phone ———— */
@@ -185,13 +170,15 @@
     .about, .feature, .honours { grid-template-columns: 1fr; }
     .about .bio p:first-child { font-size: 1.15rem; }
     .feature h4 { margin-top: 20px; }
+    .feature.flip { grid-template-columns: 1fr; margin-top: 46px; }
+    .feature.flip .frame { order: 0; }
     .honours > div + div { margin-top: 44px; }
-    .grid, .grid.four { grid-template-columns: 1fr; gap: 36px; }
+    .grid { grid-template-columns: 1fr; gap: 36px; }
+    .follow { flex-direction: column; gap: 6px; }
     .title { flex-direction: column; align-items: flex-start; gap: 12px; }
     .press li a { grid-template-columns: 1fr auto; gap: 6px 16px; padding: 22px 0; }
     .press .head { grid-column: 1 / -1; grid-row: 2; font-size: 1.15rem; }
     .press .yr { grid-row: 1; grid-column: 2; }
-    .insta { grid-template-columns: 1fr; }
     .photos { grid-template-columns: 1fr 1fr; }
     footer { flex-direction: column; align-items: center; text-align: center; }
   }
@@ -264,7 +251,7 @@
 <!-- =====================================================================
      ✏️ HOW TO ADD A VIDEO
      Copy one <div class="tile" ...> ... </div> block, paste it where you
-     want it, put the YouTube or Instagram link in data-link="", and change
+     want it, put the YouTube link in data-link="", and change
      the title (h4) and the line underneath (p).
      ===================================================================== -->
 
@@ -284,14 +271,17 @@
     <div class="grid">
       <div class="tile" data-link="https://youtu.be/AuXEoj9_gRo"><h4>In the Meantime</h4><p>Orchestra and choir</p></div>
       <div class="tile" data-link="https://www.youtube.com/watch?v=qEdhynfHiGM"><h4>Celadon Waves</h4><p>String orchestra</p></div>
-      <div class="tile" data-link="https://www.youtube.com/watch?v=_NMVpzwqax4"><h4>Kindred</h4><p>Short film score</p></div>
       <div class="tile" data-link="https://youtu.be/To_Mk1_TWo0"><h4>Suite No. 1</h4><p>Cello</p></div>
       <div class="tile" data-link="https://youtu.be/R-qIj3uG3Xs"><h4>JAM</h4><p>Violin</p></div>
       <div class="tile" data-link="https://www.youtube.com/watch?v=injzWxxzxz0"><h4>Head on the Hill</h4><p>String quartet</p></div>
-      <!-- ✏️ Last composition: the link https://youtu.be/maPyX44gN2 is missing a character.
-           Paste the full link below, add the title, and delete this comment and the two arrow lines.
-      <div class="tile" data-link="PASTE LINK HERE"><h4>Title</h4><p>Instrumentation</p></div>
-      -->
+      <div class="tile" data-link="https://youtu.be/maPyX44gN2Y"><h4>Vesnianka</h4></div>
+    </div>
+
+    <div class="tile feature flip" data-link="https://www.youtube.com/watch?v=_NMVpzwqax4">
+      <div>
+        <h4>Kindred</h4>
+        <p>Score for short film.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -318,13 +308,9 @@
     </div>
 
     <div class="minor"><h3>Jazz, Fiddle &amp; Other</h3></div>
-    <div class="grid four">
+    <div class="grid">
       <div class="tile" data-link="https://youtu.be/K9fQtjC0MZc"><h4>Matt Calvert — “1248”</h4><p>Electric violin</p></div>
-      <!-- ✏️ Give this reel a title -->
-      <div class="tile" data-link="https://www.instagram.com/reel/DTv3hWNkqb3/"><h4>From Instagram</h4><p>Reel</p></div>
       <div class="tile" data-link="https://youtu.be/ZaBrF9sn3Es"><h4>“Long Time Gone”</h4><p>With Highrise</p></div>
-      <!-- ✏️ Give this reel a title -->
-      <div class="tile" data-link="https://www.instagram.com/reel/DcrG2iXo40B/"><h4>From Instagram</h4><p>Reel</p></div>
       <div class="tile" data-link="https://youtu.be/CtFtGu4aSb8"><h4>“Shine You No More”</h4><p>Raincity Quartet</p></div>
       <div class="tile" data-link="https://youtu.be/zHsdUAg6V0U"><h4>“Jazz Monkey”</h4><p>Original, for jazz combo</p></div>
       <div class="tile" data-link="https://youtu.be/9svYfoFMHRk"><h4>Yellerjack — “Transistor Cavity”</h4><p>Guest violin</p></div>
@@ -351,20 +337,11 @@
         <span class="pub">Stir</span><span class="head">Violinist-composer Brooklyn Wood brings a fresh new voice to Music on Main’s Kessler Academy</span><span class="yr">2021</span></a></li>
     </ul>
 
-    <div class="minor" style="margin-top:100px"><h3>Instagram</h3></div>
-    <div class="insta">
-      <!-- ✏️ To feature different reels, replace the link in BOTH places inside each blockquote -->
-      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DTv3hWNkqb3/" data-instgrm-version="14">
-        <a href="https://www.instagram.com/reel/DTv3hWNkqb3/" target="_blank">View on Instagram</a>
-      </blockquote>
-      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DcrG2iXo40B/" data-instgrm-version="14">
-        <a href="https://www.instagram.com/reel/DcrG2iXo40B/" target="_blank">View on Instagram</a>
-      </blockquote>
-      <a class="follow" href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank">
-        <span class="h">@brooklyn_wood_violin</span>
-        <span class="s">Follow on Instagram</span>
-      </a>
-    </div>
+    <a class="follow" href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank">
+      <span class="s">Instagram</span>
+      <span class="h">@brooklyn_wood_violin</span>
+      <span class="s">Follow →</span>
+    </a>
 
     <div class="minor" style="margin-top:100px"><h3>Photos</h3></div>
     <div class="photos">
@@ -394,57 +371,25 @@
   <span>Montreal</span>
 </footer>
 
-<div class="modal" id="modal"><button class="close" aria-label="Close">×</button><div class="box" id="modal-box"></div></div>
-
 <!-- You don't need to touch anything below this line. -->
 <script>
-  var modal = document.getElementById("modal"), modalBox = document.getElementById("modal-box");
-
-  function instagramScript(done) {
-    if (window.instgrm) { done && done(); return; }
-    var s = document.createElement("script");
-    s.src = "https://www.instagram.com/embed.js"; s.async = true;
-    s.onload = function () { done && done(); };
-    document.body.appendChild(s);
-  }
-  function openReel(url) {
-    modalBox.innerHTML = '<blockquote class="instagram-media" data-instgrm-permalink="' + url + '" data-instgrm-version="14" style="margin:0;width:100%;min-width:0"><a href="' + url + '" target="_blank">View on Instagram</a></blockquote>';
-    modal.classList.add("open");
-    instagramScript(function () { window.instgrm.Embeds.process(); });
-  }
-  function closeReel() { modal.classList.remove("open"); modalBox.innerHTML = ""; }
-  modal.addEventListener("click", function (e) { if (e.target === modal || e.target.classList.contains("close")) closeReel(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeReel(); });
-
   document.querySelectorAll(".tile").forEach(function (tile) {
     var link = (tile.getAttribute("data-link") || "").trim();
+    var m = link.match(/(?:youtube\.com\/watch\?(?:.*&)?v=|youtu\.be\/|youtube\.com\/shorts\/|youtube\.com\/embed\/|youtube\.com\/live\/)([A-Za-z0-9_-]{11})/);
     var frame = document.createElement("div");
     frame.className = "frame";
     tile.insertBefore(frame, tile.firstChild);
-
-    var yt = link.match(/(?:youtube\.com\/watch\?(?:.*&)?v=|youtu\.be\/|youtube\.com\/shorts\/|youtube\.com\/embed\/|youtube\.com\/live\/)([A-Za-z0-9_-]{11})/);
-    var ig = link.match(/instagram\.com\/(?:reels?|p)\/([A-Za-z0-9_-]+)/);
-
-    if (yt) {
-      var id = yt[1];
-      frame.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span>';
-      frame.addEventListener("click", function () {
-        if (frame.querySelector("iframe")) return;
-        if (location.protocol === "file:") { window.open("https://www.youtube.com/watch?v=" + id, "_blank"); return; }
-        frame.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&origin=' + encodeURIComponent(location.origin) +
-          '" title="Video" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
-      });
-    } else if (ig) {
-      var url = "https://www.instagram.com/reel/" + ig[1] + "/";
-      frame.classList.add("ig");
-      frame.innerHTML = '<span class="play"></span><span class="src">Instagram</span>';
-      frame.addEventListener("click", function () { openReel(url); });
-    } else {
-      frame.style.cursor = "default";
-    }
+    if (!m) { frame.style.cursor = "default"; return; }
+    var id = m[1];
+    frame.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span>';
+    frame.addEventListener("click", function () {
+      if (frame.querySelector("iframe")) return;
+      // YouTube won't play inside a page opened straight from a computer, so open it on YouTube instead
+      if (location.protocol === "file:") { window.open("https://www.youtube.com/watch?v=" + id, "_blank"); return; }
+      frame.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&origin=' + encodeURIComponent(location.origin) +
+        '" title="Video" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+    });
   });
-
-  if (document.querySelector(".insta .instagram-media")) instagramScript();
 </script>
 
 </body>
