@@ -381,7 +381,14 @@
     tile.insertBefore(frame, tile.firstChild);
     if (!m) { frame.style.cursor = "default"; return; }
     var id = m[1];
-    frame.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span>';
+    // Sharpest thumbnail first (1280px); older videos without one fall back to smaller sizes
+    var sizes = ["maxresdefault", "sddefault", "hqdefault"], tried = 0;
+    frame.innerHTML = '<img alt="" loading="lazy" decoding="async"><span class="play"></span>';
+    var img = frame.querySelector("img");
+    function next() { if (tried < sizes.length) img.src = "https://i.ytimg.com/vi/" + id + "/" + sizes[tried++] + ".jpg"; }
+    img.onerror = next;
+    img.onload = function () { if (img.naturalWidth <= 120) next(); };  // YouTube's grey "no image" placeholder
+    next();
     frame.addEventListener("click", function () {
       if (frame.querySelector("iframe")) return;
       // YouTube won't play inside a page opened straight from a computer, so open it on YouTube instead
