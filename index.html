@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Security: only this page's own script may run, and only YouTube videos/thumbnails may load.
+     If the script at the bottom is ever edited, this line must be updated too (ask Claude). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5MbmsEtCelaeMgaVHvPmvunghomDsSBbNTamPrbTyDY='; style-src 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Brooklyn Wood — Violinist & Composer</title>
 <meta name="description" content="Brooklyn Wood is a violinist and composer from Fort Langley, British Columbia, based in Montréal.">
@@ -322,9 +325,9 @@
   <div class="menu-foot">
     <a class="mail" href="mailto:brooklynrosewood@icloud.com">brooklynrosewood@icloud.com</a>
     <div class="social">
-      <a href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank">Instagram</a>
-      <a href="https://www.youtube.com/@brooklynwoodviolin" target="_blank">YouTube</a>
-      <a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank">Cherry Classics</a>
+      <a href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.youtube.com/@brooklynwoodviolin" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank" rel="noopener noreferrer">Cherry Classics</a>
     </div>
   </div>
 </div>
@@ -353,7 +356,7 @@
       <img src="images/portrait.jpg" alt="Portrait of Brooklyn Wood">
       <div class="bio">
         <p>Brooklyn Wood is a violinist and composer from Fort Langley, British Columbia, currently living in Montréal, Québec. She studied violin performance and composition at McGill University’s Schulich School of Music with Nelson Lee and Violaine Melançon. As a violinist she performs as a substitute with the Vancouver Symphony Orchestra and Montréal’s Orchestre de l’Agora, and is as comfortable in jazz, fiddle and electric violin as classical repertoire. She performs in a piano trio, as well as a jazz quintet in Montréal.</p>
-        <p>Brooklyn’s music has been commissioned by the Prince Edward Island Symphony, Vancouver’s Music on Main, Langley Fine Arts School, and a consortium of more than a dozen trombonists from across North America. <em>Sketches of Montréal</em> for trombone and piano is published by <a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank">Cherry Classic Brass Publishing</a>, premiered at the Curtis Institute of Music by Jackson Howard and Delvan Lin in May, 2026. Her piece <em>In the Meantime</em> for orchestra and choir, based on Sarah de Leeuw’s poetry <em>Lot</em>, was premiered by LFAS in Whitehorse, Yukon at the Kwanlin Dün Cultural Centre. Brooklyn performed her own violin concerto <em>It’s All the Little Things</em> with the Prince Edward Island Symphony as part of the Under the Spire Festival in PEI, July, 2026.</p>
+        <p>Brooklyn’s music has been commissioned by the Prince Edward Island Symphony, Vancouver’s Music on Main, Langley Fine Arts School, and a consortium of more than a dozen trombonists from across North America. <em>Sketches of Montréal</em> for trombone and piano is published by <a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank" rel="noopener noreferrer">Cherry Classic Brass Publishing</a>, premiered at the Curtis Institute of Music by Jackson Howard and Delvan Lin in May, 2026. Her piece <em>In the Meantime</em> for orchestra and choir, based on Sarah de Leeuw’s poetry <em>Lot</em>, was premiered by LFAS in Whitehorse, Yukon at the Kwanlin Dün Cultural Centre. Brooklyn performed her own violin concerto <em>It’s All the Little Things</em> with the Prince Edward Island Symphony as part of the Under the Spire Festival in PEI, July, 2026.</p>
         <p>She won First Prize at the Concert Artists International Competition, performing at Carnegie Hall in April 2025, and was named one of CBC Music’s 30 hot Canadian classical musicians under 30 in 2021. Her string quartet <em>Head on the Hill</em> won First Prize and the Visionary Creativity Prize at the 2025 Vivaldi International Music Competition.</p>
       </div>
     </div>
@@ -392,13 +395,13 @@
 <!-- ============================== COMPOSER ============================== -->
 <section class="block" id="composer">
   <div class="wrap">
-    <div class="title"><h2>Composer</h2><a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank">Score at Cherry Classics</a></div>
+    <div class="title"><h2>Composer</h2><a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank" rel="noopener noreferrer">Score at Cherry Classics</a></div>
 
     <div class="tile feature" data-link="https://www.youtube.com/watch?v=K3im5KvIKTY">
       <div>
         <h4>Sketches of Montréal</h4>
         <p>For trombone and piano. Premiered by Jackson Howard and Delvan Lin.</p>
-        <a class="score" href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank">View the score</a>
+        <a class="score" href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank" rel="noopener noreferrer">View the score</a>
       </div>
     </div>
 
@@ -423,7 +426,7 @@
 <!-- ============================== VIOLINIST ============================== -->
 <section class="block raised" id="violinist">
   <div class="wrap">
-    <div class="title"><h2>Violinist</h2><a href="https://www.youtube.com/@brooklynwoodviolin" target="_blank">YouTube channel</a></div>
+    <div class="title"><h2>Violinist</h2><a href="https://www.youtube.com/@brooklynwoodviolin" target="_blank" rel="noopener noreferrer">YouTube channel</a></div>
 
     <div class="minor"><h3>Classical</h3></div>
     <div class="grid">
@@ -459,19 +462,19 @@
     <div class="title"><h2>Press</h2></div>
     <!-- ✏️ To add an article, copy one <li> ... </li> block -->
     <ul class="press">
-      <li><a href="https://www.cbc.ca/music/30-hot-canadian-classical-musicians-under-30-2022-edition-1.6521874" target="_blank">
+      <li><a href="https://www.cbc.ca/music/30-hot-canadian-classical-musicians-under-30-2022-edition-1.6521874" target="_blank" rel="noopener noreferrer">
         <span class="pub">CBC Music</span><span class="head">30 hot Canadian classical musicians under 30</span><span class="yr">2022</span></a></li>
-      <li><a href="https://langleyadvancetimes.com/2026/09/27/visiting-pianist-kicks-off-langley-music-schools-new-season/" target="_blank">
+      <li><a href="https://langleyadvancetimes.com/2026/09/27/visiting-pianist-kicks-off-langley-music-schools-new-season/" target="_blank" rel="noopener noreferrer">
         <span class="pub">Langley Advance Times</span><span class="head">Visiting pianist kicks off Langley music school’s new season</span><span class="yr">2026</span></a></li>
-      <li><a href="https://langleyadvancetimes.com/2026/03/03/trio-celebrates-musical-roots-with-saturday-show/" target="_blank">
+      <li><a href="https://langleyadvancetimes.com/2026/03/03/trio-celebrates-musical-roots-with-saturday-show/" target="_blank" rel="noopener noreferrer">
         <span class="pub">Langley Advance Times</span><span class="head">Trio celebrates musical roots with Saturday show</span><span class="yr">2026</span></a></li>
-      <li><a href="https://www.womco.online/post/the-sound-of-identity-brooklyn-wood-on-head-on-the-hill-and-artistic-expression" target="_blank">
+      <li><a href="https://www.womco.online/post/the-sound-of-identity-brooklyn-wood-on-head-on-the-hill-and-artistic-expression" target="_blank" rel="noopener noreferrer">
         <span class="pub">Vivaldi Competition</span><span class="head">The sound of identity: Brooklyn Wood on <em>Head on the Hill</em></span><span class="yr">2025</span></a></li>
-      <li><a href="https://www.createastir.ca/articles/kessler-academy-2021-music-on-main" target="_blank">
+      <li><a href="https://www.createastir.ca/articles/kessler-academy-2021-music-on-main" target="_blank" rel="noopener noreferrer">
         <span class="pub">Stir</span><span class="head">Violinist-composer Brooklyn Wood brings a fresh new voice to Music on Main’s Kessler Academy</span><span class="yr">2021</span></a></li>
     </ul>
 
-    <a class="follow" href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank">
+    <a class="follow" href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank" rel="noopener noreferrer">
       <span class="s">Instagram</span>
       <span class="h">@brooklyn_wood_violin</span>
       <span class="s">Follow →</span>
@@ -479,10 +482,10 @@
 
     <div class="minor" style="margin-top:100px"><h3>Photos</h3></div>
     <div class="photos">
-      <a href="images/hero.jpg" target="_blank"><img src="images/hero.jpg" alt="Brooklyn Wood with violin"></a>
-      <a href="images/portrait.jpg" target="_blank"><img src="images/portrait.jpg" alt="Portrait of Brooklyn Wood"></a>
-      <a href="images/about.jpg" target="_blank"><img src="images/about.jpg" alt="Brooklyn Wood in red with violin"></a>
-      <a href="images/composer.jpg" target="_blank"><img src="images/composer.jpg" alt="Brooklyn Wood at a keyboard"></a>
+      <a href="images/hero.jpg" target="_blank" rel="noopener noreferrer"><img src="images/hero.jpg" alt="Brooklyn Wood with violin"></a>
+      <a href="images/portrait.jpg" target="_blank" rel="noopener noreferrer"><img src="images/portrait.jpg" alt="Portrait of Brooklyn Wood"></a>
+      <a href="images/about.jpg" target="_blank" rel="noopener noreferrer"><img src="images/about.jpg" alt="Brooklyn Wood in red with violin"></a>
+      <a href="images/composer.jpg" target="_blank" rel="noopener noreferrer"><img src="images/composer.jpg" alt="Brooklyn Wood at a keyboard"></a>
     </div>
   </div>
 </section>
@@ -496,9 +499,9 @@
     <p class="caps" style="font-size:0.74rem">Performances, commissions &amp; lessons</p>
     <a class="email" href="mailto:brooklynrosewood@icloud.com">brooklynrosewood@icloud.com</a>
     <div class="links">
-      <a href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank">Instagram</a>
-      <a href="https://www.youtube.com/@brooklynwoodviolin" target="_blank">YouTube</a>
-      <a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank">Cherry Classics</a>
+      <a href="https://www.instagram.com/brooklyn_wood_violin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.youtube.com/@brooklynwoodviolin" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://cherryclassics.com/collections/latest-releases/products/wood-sketches-of-montreal-for-trombone-and-piano" target="_blank" rel="noopener noreferrer">Cherry Classics</a>
     </div>
   </div>
 </section>
@@ -529,8 +532,13 @@
   function openVideo(id, title, meta) {
     // YouTube won't play inside a page opened straight from a computer, so open it on YouTube instead
     if (location.protocol === "file:") { window.open("https://www.youtube.com/watch?v=" + id, "_blank"); return; }
-    playerFrame.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&origin=' + encodeURIComponent(location.origin) +
-      '" title="' + title.replace(/"/g, "&quot;") + '" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube.com/embed/" + id + "?autoplay=1&rel=0&origin=" + encodeURIComponent(location.origin);
+    f.title = title;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    f.allowFullscreen = true;
+    playerFrame.replaceChildren(f);
     document.getElementById("player-title").textContent = title;
     document.getElementById("player-meta").textContent = meta;
     player.classList.add("open"); player.setAttribute("aria-hidden", "false"); body.classList.add("player-on");
@@ -539,7 +547,7 @@
   function closeVideo() {
     player.classList.remove("open"); player.setAttribute("aria-hidden", "true"); body.classList.remove("player-on");
     body.style.overflow = "";
-    setTimeout(function () { playerFrame.innerHTML = ""; }, 400);
+    setTimeout(function () { playerFrame.replaceChildren(); }, 400);
   }
   document.getElementById("player-close").addEventListener("click", closeVideo);
   player.addEventListener("click", function (e) { if (e.target === player) closeVideo(); });
