@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- Security: only this page's own script may run, fonts and images load from this site, and only YouTube videos/thumbnails load from outside.
-     If the script at the bottom is ever edited, the sha256 below must be updated too (ask Claude). -->
+     If the script at the bottom is ever edited, the sha256 below must be updated too (the browser console names the new value if it no longer matches). -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-y0E0xO2J7SJWqeTcaxetDNx/XpZDP+qwlqUWVwY9qYg='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Brooklyn Wood — Violinist & Composer</title>
@@ -336,15 +336,15 @@
   /* ================= phones ================= */
   @media (max-width: 860px) {
     :root { --bar-h: 105px; }
-    .bar .wrap { height: auto; flex-wrap: wrap; row-gap: 0; padding-top: 4px; padding-bottom: 0; }
+    .bar .wrap { height: auto; flex-wrap: wrap; row-gap: 0; padding-top: 10px; padding-bottom: 0; }
     .bar .mark { margin-right: auto; }
-    .bar nav { order: 3; width: calc(100% + var(--edge) * 2); margin: 0 calc(var(--edge) * -1); border-top: 1px solid var(--hair); overflow-x: auto; scrollbar-width: none; }
+    .bar nav { order: 3; width: calc(100% + var(--edge) * 2); margin: 10px calc(var(--edge) * -1) 0; border-top: 1px solid var(--hair); overflow-x: auto; scrollbar-width: none; }
     .bar nav { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
     .bar nav ul { padding: 4px calc(var(--edge) + 28px) 6px var(--edge); gap: 18px; width: max-content; }
     .bar nav a { font-size: 0.875rem; gap: 7px; }
     .bar .wrap { column-gap: var(--u); }
     .bar .mark { font-size: 0.9375rem; }
-    .bar .block { padding: 0 var(--u); font-size: 0.8125rem; min-height: 44px; }
+    .bar .block { padding: 0 calc(var(--u) * 1.25); font-size: 0.8125rem; min-height: 44px; }
     .hero .wrap { --sh: 184px; min-height: 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; row-gap: 0; padding-top: calc(var(--u) * 3); padding-bottom: calc(var(--u) * 4); }
     .hero .ruled { display: none; }
     .hero h1 { grid-column: 1; grid-row: 1; position: static; writing-mode: horizontal-tb; transform: none; font-size: clamp(2.75rem, 14vw, 4.5rem); line-height: 0.86; white-space: normal; }
