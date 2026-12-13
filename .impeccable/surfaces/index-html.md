@@ -58,4 +58,4 @@ related_targets: []
 - Strum strength set between the two earlier versions and scaled to scroll speed; scroll strum on desktop too; rolling-shutter wave drawing. `?touch=on` hook removed.
 - Desktop movement heads: summary dropped; title → staff → big record flush right. Feature realigned: photo fills cols 1-5, play still sits on the staff line. Booking headline line-height 1.02.
 - Honours renamed Commissions & Awards (title and nav; anchor stays #honours). Nav gets its own row at 861-1180px. Tap rings a staff ~3s with a light haptic.
-- Tab icon: round crop of her face from hero.jpg (images/favicon.png, 96px; images/apple-touch-icon.jpg, 180px).
+- Tab icon: round crop of her face from photo1.jpg (images/favicon.png, 96px; images/apple-touch-icon.jpg, 180px).

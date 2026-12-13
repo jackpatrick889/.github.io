@@ -41,7 +41,7 @@ She works as a violinist and a composer at the same professional level. She has 
 - Works list: Sketches of Montréal, In the Meantime, Celadon Waves, Suite No. 1, JAM, Head on the Hill, Vesnianka, Kindred (film score).
 - About 18 performance videos on YouTube, in classical and jazz/fiddle/other.
 - Press: CBC Music, Langley Advance Times (×2), Vivaldi Competition / WOMCO, Stir.
-- Photos: `images/hero.jpg`, `images/portrait.jpg`, `images/about.jpg`, `images/composer.jpg`.
+- Photos: `images/photo1.jpg`, `images/photo3.jpg`, `images/photo2.jpg`, `images/photo4.jpg`.
 - Absent: testimonials, quotes from presenters, audio-only recordings, an upcoming concerts list, a press kit / downloadable bio. Do not invent any of these.
 
 ## Product Principles
