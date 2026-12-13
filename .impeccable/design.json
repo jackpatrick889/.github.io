@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T23:28:59+00:00",
+  "title": "Design System: Brooklyn Wood",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#eff0f1",
+        "cssVar": "--paper",
+        "tonalRamp": [
+          "#252628",
+          "#3c4044",
+          "#53595f",
+          "#6b737a",
+          "#8d949b",
+          "#adb2b8",
+          "#ced1d4",
+          "#eff0f1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0d0d0c",
+        "cssVar": "--ink",
+        "tonalRamp": [
+          "#0d0d0c",
+          "#272725",
+          "#42423d",
+          "#5d5d56",
+          "#77776e",
+          "#989890",
+          "#d3d3cf",
+          "#f3f3f2"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#52555a",
+        "cssVar": "--ink-2",
+        "tonalRamp": [
+          "#252627",
+          "#3d3f43",
+          "#52555a",
+          "#6d7178",
+          "#8f9399",
+          "#afb2b6",
+          "#cfd1d3",
+          "#f2f2f3"
+        ]
+      },
+      "violinist-red": {
+        "role": "primary",
+        "displayName": "Violinist Red",
+        "canonical": "#c82916",
+        "cssVar": "--red",
+        "tonalRamp": [
+          "#391814",
+          "#73180d",
+          "#a12112",
+          "#c82916",
+          "#ea503e",
+          "#f08275",
+          "#f6b4ac",
+          "#f8edec"
+        ]
+      },
+      "composer-blue": {
+        "role": "secondary",
+        "displayName": "Composer Blue",
+        "canonical": "#1e3fc2",
+        "cssVar": "--blue",
+        "tonalRamp": [
+          "#151c37",
+          "#11246e",
+          "#18329b",
+          "#1e3fc2",
+          "#4565e2",
+          "#7a91eb",
+          "#afbdf3",
+          "#edeff8"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(13, 13, 12, 0.9)",
+        "cssVar": "--hair",
+        "tonalRamp": [
+          "#0d0d0c",
+          "#272725",
+          "#42423d",
+          "#5d5d56",
+          "#77776e",
+          "#989890",
+          "#d3d3cf",
+          "#f3f3f2"
+        ]
+      },
+      "grid-line": {
+        "role": "neutral",
+        "displayName": "Grid line",
+        "canonical": "rgba(13, 13, 12, 0.075)",
+        "cssVar": "--grid-line",
+        "tonalRamp": [
+          "#0d0d0c",
+          "#272725",
+          "#42423d",
+          "#5d5d56",
+          "#77776e",
+          "#989890",
+          "#d3d3cf",
+          "#f3f3f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name only; vertical on desktop, horizontal on phones."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, led by a dot; contact headline slightly smaller and balanced."
+      },
+      "roles": {
+        "displayName": "Roles",
+        "purpose": "Violinist and Composer in the opening."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The featured piece in each movement, sentence case."
+      },
+      "ledger-head": {
+        "displayName": "Ledger head",
+        "purpose": "List headings (Classical, Commissions, Awards), uppercase."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Bio and row titles; tabular numbers."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The one sentence beside a section title."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Lines under titles, counts, captions, in Ink 2."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Location line and footer, uppercase; never above a heading."
+      },
+      "email": {
+        "displayName": "Email",
+        "purpose": "The address in the close, underlined 3px."
+      }
+    },
+    "spacingMeta": {
+      "unit": {
+        "cssVar": "--u",
+        "purpose": "One staff space."
+      },
+      "staff": {
+        "cssVar": "--staff",
+        "purpose": "Five-line staff height (4 units)."
+      },
+      "edge": {
+        "cssVar": "--edge",
+        "purpose": "Side margin of the page."
+      },
+      "bar-height": {
+        "cssVar": "--bar-h",
+        "purpose": "Top bar height; the script overwrites it with the measured height so anchors land below the bar."
+      }
+    },
+    "shadows": [
+      {
+        "name": "player-float",
+        "value": "0 18px 40px -18px rgba(13, 13, 12, 0.45)",
+        "purpose": "Docked player only."
+      },
+      {
+        "name": "notehead-ring",
+        "value": "0 0 0 4px <signal colour>",
+        "purpose": "Ring round a row notehead on hover and while playing; not elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-land",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single curve for every entrance."
+      },
+      {
+        "name": "opening-rule",
+        "value": "staff scaleX 0 to 1, 0.9s",
+        "purpose": "Opening: the staff is ruled left to right."
+      },
+      {
+        "name": "opening-land",
+        "value": "opacity 0 and translate 0 -36px to rest, 0.7s; portrait at 0.3s; strings strummed at 0.85s",
+        "purpose": "Opening: the portrait lands on the strings, then they sound."
+      },
+      {
+        "name": "opening-rise",
+        "value": "stem scaleY 0 to 1, 0.6s at 0.85s",
+        "purpose": "Opening: the portrait's stem rises."
+      },
+      {
+        "name": "dock",
+        "value": "opacity 0 and translate 0 24px to rest, 0.45s",
+        "purpose": "Player entrance."
+      },
+      {
+        "name": "state-fade",
+        "value": "background-color and color 0.2s",
+        "purpose": "Hover and state changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "No animation, no smooth scroll, no dock slide; the opening also renders composed without JavaScript."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "medium",
+        "value": "1100px",
+        "query": "max-width: 1100px"
+      },
+      {
+        "name": "phone",
+        "value": "860px",
+        "query": "max-width: 860px"
+      },
+      {
+        "name": "narrow-header",
+        "value": "400px",
+        "query": "max-width: 400px"
+      }
+    ],
+    "constraints": [
+      {
+        "name": "csp-script-hash",
+        "body": "The CSP allows only the inline script whose sha256 is in the meta tag. Any edit to that script means recomputing the hash."
+      },
+      {
+        "name": "csp-fonts",
+        "body": "font-src 'self': fonts must be self-hosted in fonts/."
+      },
+      {
+        "name": "csp-external",
+        "body": "Only YouTube embeds (frame-src) and i.ytimg.com thumbnails (img-src) load from outside the site."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Block",
+      "kind": "button",
+      "refersTo": "block",
+      "description": "Square black control for the main actions (Book or commission, Write an email).",
+      "html": "<a class=\"ds-block\" href=\"#\">Book or commission</a>",
+      "css": ".ds-block { display:inline-flex; align-items:center; gap:15px; min-height:52px; padding:0 24px; background:#0d0d0c; color:#eff0f1; border:2px solid #0d0d0c; font:750 1rem/1.2 Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif; letter-spacing:0.02em; text-decoration:none; transition:background-color .2s, color .2s; } .ds-block:hover { background:#eff0f1; color:#0d0d0c; } .ds-block:focus-visible { outline:3px solid #1e3fc2; outline-offset:3px; } .ds-block:active { background:#0d0d0c; color:#eff0f1; }"
+    },
+    {
+      "name": "Block (line)",
+      "kind": "button",
+      "refersTo": "block-line",
+      "description": "Outlined block for secondary actions (Copy address, Score at Cherry Classics).",
+      "html": "<button class=\"ds-block-line\" type=\"button\">Copy address</button>",
+      "css": ".ds-block-line { display:inline-flex; align-items:center; min-height:52px; padding:0 24px; background:transparent; color:#0d0d0c; border:2px solid #0d0d0c; font:750 1rem/1.2 Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif; letter-spacing:0.02em; cursor:pointer; transition:background-color .2s, color .2s; } .ds-block-line:hover { background:#0d0d0c; color:#eff0f1; } .ds-block-line:focus-visible { outline:3px solid #1e3fc2; outline-offset:3px; } .ds-block-line:active { background:#0d0d0c; color:#eff0f1; }"
+    },
+    {
+      "name": "Text link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Bold link with a 2px underline and a small arrow.",
+      "html": "<a class=\"ds-txt\" href=\"#\">Hear her play<svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M8 2v11M3 8l5 5 5-5\"/></svg></a>",
+      "css": ".ds-txt { display:inline-flex; align-items:center; gap:12px; min-height:44px; color:#0d0d0c; font:700 1.0625rem/1.2 Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif; text-decoration:none; border-bottom:2px solid currentColor; } .ds-txt svg { width:16px; height:16px; } .ds-txt:hover { color:#52555a; } .ds-txt:focus-visible { outline:3px solid #1e3fc2; outline-offset:3px; } .ds-txt:active { color:#0d0d0c; }"
+    },
+    {
+      "name": "Play disc",
+      "kind": "button",
+      "refersTo": "play-disc-violinist",
+      "description": "Outlined notehead in the movement's colour that fills when struck.",
+      "html": "<a class=\"ds-play\" href=\"#\"><span class=\"ds-play-disc\" aria-hidden=\"true\"><svg viewBox=\"0 0 20 20\" fill=\"currentColor\"><path d=\"M4 2.5v15L17 10z\"/></svg></span>Play the performance</a>",
+      "css": ".ds-play { --sig:#c82916; display:inline-flex; align-items:center; gap:18px; min-height:72px; color:#0d0d0c; font:750 1.0625rem/1.2 Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif; text-decoration:none; } .ds-play-disc { width:72px; height:72px; border-radius:50%; display:grid; place-items:center; border:3px solid var(--sig); color:var(--sig); transition:transform .25s cubic-bezier(0.16,1,0.3,1), background-color .2s, color .2s; } .ds-play-disc svg { width:22px; height:22px; margin-left:4px; } .ds-play:hover .ds-play-disc, .ds-play:active .ds-play-disc { background:var(--sig); color:#eff0f1; } .ds-play:hover .ds-play-disc { transform:scale(1.06); } .ds-play:focus-visible { outline:3px solid #1e3fc2; outline-offset:3px; }"
+    },
+    {
+      "name": "Ledger row",
+      "kind": "custom",
+      "refersTo": "ledger-row",
+      "description": "A recording or work: notehead thumbnail, title, meta, Play mark.",
+      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-nh\"></span><span><span class=\"ds-t\">Franck — Sonata in A major</span><span class=\"ds-meta\">Violin and piano</span></span><span class=\"ds-go\">Play</span></a>",
+      "css": ".ds-row { display:grid; grid-template-columns:56px 1fr auto; align-items:center; column-gap:24px; min-height:84px; padding:15px 0; border-bottom:1px solid rgba(13,13,12,.9); color:#0d0d0c; text-decoration:none; font-family:Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif; } .ds-nh { width:56px; height:56px; border-radius:50%; background:#0d0d0c; transition:box-shadow .2s; } .ds-t { display:block; font-weight:700; font-size:1.0625rem; line-height:1.25; } .ds-meta { display:block; margin-top:2px; color:#52555a; font-size:.9375rem; line-height:1.45; } .ds-go { display:inline-flex; align-items:center; gap:8px; font-size:.8125rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; } .ds-go::after { content:''; width:12px; height:12px; border-radius:50%; border:2px solid #0d0d0c; } .ds-row:hover .ds-t { text-decoration:underline; text-decoration-thickness:2px; } .ds-row:hover .ds-nh { box-shadow:0 0 0 4px #c82916; } .ds-row:active .ds-go::after { background:#c82916; border-color:#c82916; } .ds-row:focus-visible { outline:3px solid #1e3fc2; outline-offset:3px; }"
+    },
+    {
+      "name": "Play control with still",
+      "kind": "control",
+      "refersTo": "play-still",
+      "description": "The featured play control: the video's own 16:9 still (216px, greyscale at rest, hairline frame 5px out) with a 56px play notehead on its centre; the ring fills in the movement colour on hover and once played.",
+      "html": "<a class=\"ds-play\" href=\"#\"><span class=\"ds-thumb\"><span class=\"ds-disc\"></span></span><span>Play the performance</span></a>",
+      "css": ".ds-play{display:inline-flex;align-items:center;gap:24px;font-weight:750;color:#0d0d0c;text-decoration:none}.ds-thumb{position:relative;width:216px;aspect-ratio:16/9;background:#52555a;outline:1px solid rgba(13,13,12,.9);outline-offset:5px}.ds-disc{position:absolute;left:50%;top:50%;width:56px;height:56px;border-radius:50%;background:#eff0f1;border:3px solid #c82916;transform:translate(-50%,-50%)}"
+    },
+    {
+      "name": "Top bar",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "Sticky paper bar with mark, section nav (hollow circles fill for the current section) and Book block.",
+      "html": "<div class=\"ds-bar\"><a class=\"ds-mark\" href=\"#\"><span class=\"ds-dot\"></span>Brooklyn Wood</a><nav><a class=\"ds-nav\" href=\"#\" aria-current=\"true\">Violinist</a><a class=\"ds-nav\" href=\"#\">Composer</a><a class=\"ds-nav\" href=\"#\">About</a></nav><a class=\"ds-bar-block\" href=\"#\">Book or commission</a></div>",
+      "css": ".ds-bar { display:flex; align-items:center; gap:36px; height:64px; padding:10px 24px; background:#eff0f1; border-bottom:1px solid rgba(13,13,12,.9); font-family:Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif; color:#0d0d0c; } .ds-mark { display:inline-flex; align-items:center; gap:12px; font-weight:800; font-size:1.0625rem; letter-spacing:-.01em; text-transform:uppercase; text-decoration:none; color:inherit; } .ds-dot { width:14px; height:14px; border-radius:50%; background:#0d0d0c; } .ds-bar nav { margin-left:auto; display:flex; gap:30px; } .ds-nav { display:inline-flex; align-items:center; gap:8px; min-height:44px; font-weight:650; font-size:.9375rem; text-decoration:none; color:inherit; } .ds-nav::before { content:''; width:9px; height:9px; border-radius:50%; border:1.5px solid #0d0d0c; transition:background-color .2s; } .ds-nav:hover::before { background:#52555a; border-color:#52555a; } .ds-nav[aria-current='true']::before { background:#c82916; border-color:#c82916; } .ds-nav:focus-visible, .ds-bar-block:focus-visible { outline:3px solid #1e3fc2; outline-offset:3px; } .ds-bar-block { display:inline-flex; align-items:center; min-height:44px; padding:0 24px; background:#0d0d0c; color:#eff0f1; border:2px solid #0d0d0c; font-weight:750; font-size:.9375rem; text-decoration:none; } .ds-bar-block:hover { background:#eff0f1; color:#0d0d0c; } .ds-bar-block:active { background:#0d0d0c; color:#eff0f1; }"
+    },
+    {
+      "name": "Docked player",
+      "kind": "card",
+      "refersTo": "now-playing",
+      "description": "Now-playing panel docked bottom-right; the one floating object.",
+      "html": "<div class=\"ds-now\"><div class=\"ds-now-top\"><span class=\"ds-now-dot\"></span><strong>Korngold — Violin Concerto</strong><button class=\"ds-now-x\" type=\"button\" aria-label=\"Close video\"><svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"><path d=\"M4 4l12 12M16 4 4 16\"/></svg></button></div><div class=\"ds-now-frame\"></div></div>",
+      "css": ".ds-now { width:min(480px,100%); background:#eff0f1; border:2px solid #0d0d0c; box-shadow:0 18px 40px -18px rgba(13,13,12,.45); font-family:Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif; color:#0d0d0c; } .ds-now-top { display:grid; grid-template-columns:22px 1fr 44px; align-items:center; gap:12px; padding:12px 12px 12px 18px; font-size:1rem; font-weight:750; } .ds-now-dot { width:18px; height:18px; border-radius:50%; background:#c82916; } .ds-now-x { width:44px; height:44px; display:grid; place-items:center; background:none; border:0; cursor:pointer; color:#0d0d0c; } .ds-now-x svg { width:20px; height:20px; } .ds-now-x:hover, .ds-now-x:active { background:#0d0d0c; color:#eff0f1; } .ds-now-x:focus-visible { outline:3px solid #1e3fc2; outline-offset:3px; } .ds-now-frame { aspect-ratio:16/9; background:#0d0d0c; }"
+    },
+    {
+      "name": "Staff with final barline",
+      "kind": "custom",
+      "description": "Five-line staff ending in a thin and a thick bar; closes the page.",
+      "html": "<div class=\"ds-finale\" aria-hidden=\"true\"><div class=\"ds-staff\"></div></div>",
+      "css": ".ds-finale { position:relative; height:49px; } .ds-staff { position:absolute; left:0; right:28px; height:49px; background:repeating-linear-gradient(to bottom, rgba(13,13,12,.9) 0 1px, transparent 1px 12px); } .ds-finale::before, .ds-finale::after { content:''; position:absolute; top:0; height:49px; background:#0d0d0c; } .ds-finale::before { right:20px; width:3px; } .ds-finale::after { right:0; width:12px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Abstract Score",
+    "overview": "The site is a Swiss concert poster printed on cool, unprinted paper, where every shape is a piece of notation. Five-line staves set the spacing, circles are noteheads, and thick black bars are stems and barlines. Her name runs up the left edge like a poster's spine; her portrait sits on the staff as the biggest notehead on the page; credits, recordings and works are smaller noteheads on ruled rows. The page ends on a final double barline.\n\nBlack ink does almost all the work. Two signal colours mean one thing each: vermilion is the Violinist, cobalt is the Composer. Photos are cropped to circles everywhere except the Photos section, where presenters need the whole frame. It rejects the dark luxury portfolio and the white classical-musician template with a big serif name.\n\nThe whole site is one `index.html` with inline CSS and one inline script, a self-hosted Archivo font in `fonts/`, and four photos in `images/`. A strict Content-Security-Policy is part of the design, not an afterthought.",
+    "keyCharacteristics": [
+      "Cool paper, black ink, one signal colour per movement.",
+      "Spacing is counted in staff spaces (12px).",
+      "Circles are noteheads; square black blocks are controls.",
+      "A faint, visible 12-column grid behind the opening and the close.",
+      "One opening motion: the staff is ruled, then the notes land on it."
+    ],
+    "rules": [
+      {
+        "name": "The One Colour Per Movement Rule",
+        "body": "Red appears only in the Violinist movement and blue only in the Composer movement (blue's one shared job is the focus ring). About, Press, Photos and Contact are black and paper. There is no third colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Titles-In-Italics-Without-Italics Rule",
+        "body": "Work titles are wrapped in `<i>` or `<em>` for meaning but set upright in ledger rows; in running bio text they stay italic.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only One Floats Rule",
+        "body": "The docked player is the one object that sits above the paper. Nothing else gets a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set section spacing, gutters and component gaps in multiples of the 12px staff space.",
+      "**Do** use red only for Violinist and blue only for Composer (plus blue for focus outlines).",
+      "**Do** crop photos as circles sitting on a staff, except in the Photos section (2:3 rectangles).",
+      "**Do** add a recording by copying one existing row in `index.html` and changing the YouTube address in both places, the title and the meta line (the comment above the Violinist section explains it).",
+      "**Do** keep every tap target at least 44px tall.",
+      "**Do** list works by title plus instrumentation.",
+      "**Do** recompute the `sha256` in the Content-Security-Policy whenever the inline script changes by even one character, or the script stops running.",
+      "**Do** keep fonts self-hosted in `fonts/`; the policy allows fonts only from this site (`font-src 'self'`)."
+    ],
+    "donts": [
+      "**Don't** add eyebrows or kickers (small uppercase labels above a heading). Section titles stand on their own.",
+      "**Don't** add credits, quotes, testimonials, dates or prizes that are not already hers and sourced.",
+      "**Don't** change the bio text until Brooklyn signs off on the change.",
+      "**Don't** load anything from outside the site except YouTube embeds and thumbnails: no web fonts, scripts, trackers, analytics or forms.",
+      "**Don't** add a third signal colour, gradients, or shadows (the docked player is the only floating object).",
+      "**Don't** round the corners of blocks, the bar or the player; only noteheads are round.",
+      "**Don't** add new photos beyond the four in `images/` without a new decision."
+    ]
+  }
+}
